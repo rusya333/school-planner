@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Мой школьный планировщик</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Мой школьный планировщик 📚</h1>
+    <p>Моё расписание на неделю</p>
+</header>
+
+<main>
+
+    <!-- РАСПИСАНИЕ -->
+    <section class="card">
+        <h2>📅 Расписание</h2>
+
+        <div class="days">
+            <button class="day active" data-day="monday">Пн</button>
+            <button class="day" data-day="tuesday">Вт</button>
+            <button class="day" data-day="wednesday">Ср</button>
+            <button class="day" data-day="thursday">Чт</button>
+            <button class="day" data-day="friday">Пт</button>
+            <button class="day" data-day="saturday">Сб</button>
+            <button class="day" data-day="sunday">Вс</button>
+        </div>
+
+        <h3 id="dayTitle">Понедельник</h3>
+
+        <div id="schedule"></div>
+    </section>
+
+
+    <!-- ДОМАШНИЕ ЗАДАНИЯ -->
+    <section class="card">
+
+        <h2>📝 Домашние задания</h2>
+
+        <div id="tasks">
+
+            <label class="task">
+                <input type="checkbox">
+                <span>Решить задачи по алгебре</span>
+            </label>
+
+            <label class="task">
+                <input type="checkbox">
+                <span>Выучить параграф по биологии</span>
+            </label>
+
+            <label class="task">
+                <input type="checkbox">
+                <span>Подготовиться к физике</span>
+            </label>
+
+            <label class="task">
+                <input type="checkbox">
+                <span>Прочитать произведение по литературе</span>
+            </label>
+
+            <label class="task">
+                <input type="checkbox">
+                <span>Повторить английские слова</span>
+            </label>
+
+        </div>
+
+    </section>
+
+
+    <!-- ПРОГРЕСС -->
+    <section class="card">
+
+        <h2>📊 Мой прогресс</h2>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <p id="progressText">Выполнено: 0 из 5</p>
+
+    </section>
+
+</main>
+
+  
+
+<footer>
+    Мой планировщик 💖
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -5,143 +5,260 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f5f7fb;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f5f5f7;
     color: #222;
-    min-height: 100vh;
+    padding-bottom: 30px;
 }
 
-header {
+.header {
+    background: #ffffff;
+    padding: 28px 20px;
     text-align: center;
-    padding: 35px 20px;
-    background: white;
+    border-bottom: 1px solid #e5e5e5;
 }
 
-header h1 {
-    font-size: 30px;
-    margin-bottom: 10px;
+.header h1 {
+    font-size: 24px;
+    margin-bottom: 8px;
 }
 
-header p {
+.header p {
     color: #777;
+    font-size: 14px;
 }
 
-main {
-    max-width: 800px;
-    margin: 30px auto;
-    padding: 0 20px;
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 18px;
 }
 
 .card {
     background: white;
-    padding: 25px;
-    margin-bottom: 20px;
     border-radius: 20px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
 }
 
 .card h2 {
-    margin-bottom: 20px;
+    font-size: 20px;
+    margin-bottom: 16px;
 }
 
+.card h3 {
+    margin: 18px 0 12px;
+    font-size: 18px;
+}
 
-/* ДНИ НЕДЕЛИ */
+/* ДНИ */
 
 .days {
     display: flex;
-    gap: 8px;
-    margin-bottom: 25px;
+    gap: 7px;
     overflow-x: auto;
 }
 
 .day {
     border: none;
-    background: #eef0f6;
-    padding: 12px 15px;
+    background: #f0f0f2;
     border-radius: 12px;
+    padding: 10px 13px;
+    font-size: 14px;
     cursor: pointer;
-    font-size: 15px;
-    min-width: 50px;
+    white-space: nowrap;
 }
 
 .day.active {
-    background: #6c63ff;
+    background: #222;
     color: white;
 }
 
-.day:hover {
-    transform: translateY(-2px);
-}
-
-
-/* НАЗВАНИЕ ДНЯ */
-
-#dayTitle {
-    font-size: 22px;
-    margin-bottom: 15px;
-}
-
-
-/* УРОКИ */
+/* РАСПИСАНИЕ */
 
 .lesson {
     display: flex;
     align-items: center;
-    gap: 15px;
-    padding: 15px;
-    margin-bottom: 10px;
-    background: #f7f8fc;
-    border-radius: 14px;
+    gap: 12px;
+    padding: 13px;
+    margin-bottom: 8px;
+    background: #f7f7f8;
+    border-radius: 12px;
 }
 
 .lesson-number {
     width: 30px;
     height: 30px;
+    border-radius: 9px;
+    background: #222;
+    color: white;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #6c63ff;
-    color: white;
-    border-radius: 50%;
     font-weight: bold;
+    font-size: 13px;
 }
 
 .lesson-name {
-    font-size: 16px;
+    font-size: 15px;
 }
 
+/* ЗАГОЛОВОК ЗАДАНИЙ */
 
-/* ДОМАШНИЕ ЗАДАНИЯ */
-
-.task {
+.section-title {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.section-title h2 {
+    margin-bottom: 0;
+}
+
+.add-button {
+    border: none;
+    background: #222;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ФОРМА */
+
+.task-form {
+    margin-top: 16px;
+    padding: 15px;
+    background: #f7f7f8;
+    border-radius: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+.task-form input {
+    width: 100%;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 11px;
+    padding: 12px;
+    margin-bottom: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+.task-form input:focus {
+    border-color: #999;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.form-buttons button {
+    flex: 1;
+    border: none;
+    border-radius: 11px;
+    padding: 11px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#saveTaskButton {
+    background: #222;
+    color: white;
+}
+
+#cancelTaskButton {
+    background: #e8e8ea;
+    color: #222;
+}
+
+/* ДОМАШКА */
+
+.homework-task {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     gap: 12px;
     padding: 15px;
-    margin-bottom: 10px;
-    background: #f7f8fc;
-    border-radius: 12px;
-    cursor: pointer;
+    margin-top: 10px;
+    background: #f7f7f8;
+    border-radius: 15px;
+    transition: 0.2s;
 }
 
-.task input {
-    width: 20px;
-    height: 20px;
-    cursor: pointer;
+.homework-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
 }
 
-.task input:checked + span {
+.homework-info strong {
+    font-size: 15px;
+}
+
+.homework-info span {
+    font-size: 14px;
+    word-break: break-word;
+}
+
+.homework-info small {
+    color: #888;
+    font-size: 12px;
+}
+
+.homework-actions {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.homework-actions button {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 11px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.complete-button {
+    background: #e8e8ea;
+}
+
+.delete-button {
+    background: #eeeeef;
+}
+
+.homework-task.completed {
+    opacity: 0.55;
+}
+
+.homework-task.completed .homework-info span {
     text-decoration: line-through;
-    color: #999;
 }
 
+.empty-message {
+    text-align: center;
+    color: #888;
+    padding: 20px 5px 5px;
+}
 
 /* ПРОГРЕСС */
 
-.progress-bar {
+.progress-container {
     width: 100%;
-    height: 18px;
-    background: #e8e8ee;
+    height: 12px;
+    background: #eeeeef;
     border-radius: 20px;
     overflow: hidden;
 }
@@ -149,58 +266,93 @@ main {
 #progress {
     height: 100%;
     width: 0%;
-    background: #6c63ff;
+    background: #222;
     border-radius: 20px;
     transition: width 0.3s ease;
 }
 
 #progressText {
-    margin-top: 12px;
-    color: #666;
+    margin-top: 10px;
+    color: #777;
+    font-size: 14px;
 }
 
+/* ЗАНЯТИЯ */
 
-/* ПОДВАЛ */
+.activity {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: #f7f7f8;
+    border-radius: 14px;
+    padding: 14px;
+    margin-top: 9px;
+}
+
+.activity span {
+    color: #777;
+    font-size: 14px;
+}
+
+/* ЦЕЛИ */
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: #f7f7f8;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.task input {
+    width: 18px;
+    height: 18px;
+}
+
+/* ФУТЕР */
 
 footer {
     text-align: center;
-    padding: 30px;
-    color: #888;
+    color: #999;
+    font-size: 13px;
+    padding: 10px;
 }
 
+/* ТЕЛЕФОН */
 
-/* 📱 ТЕЛЕФОН */
+@media (max-width: 500px) {
 
-@media (max-width: 600px) {
-
-    header {
-        padding: 30px 15px;
+    .header h1 {
+        font-size: 21px;
     }
 
-    header h1 {
-        font-size: 25px;
-    }
-
-    main {
-        margin-top: 20px;
-        padding: 0 12px;
+    .container {
+        padding: 12px;
     }
 
     .card {
-        padding: 18px;
-        border-radius: 16px;
+        padding: 16px;
+        border-radius: 18px;
     }
 
-    .days {
-        gap: 6px;
+    .section-title {
+        align-items: center;
     }
 
-    .day {
-        min-width: 45px;
-        padding: 10px;
+    .section-title h2 {
+        font-size: 18px;
     }
 
-    .lesson {
+    .add-button {
+        padding: 9px 11px;
+        font-size: 13px;
+    }
+
+    .homework-task {
         padding: 13px;
     }
+
 }

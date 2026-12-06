@@ -1,31 +1,47 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#ffffff">
-<link rel="apple-touch-icon" href="icon.png">
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Мой школьный планировщик</title>
 
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="apple-touch-icon" href="icon.png">
+
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-<header>
-    <h1>Мой школьный планировщик 📚</h1>
-    <p>Моё расписание на неделю</p>
+<header class="header">
+
+    <h1>📚 Мой школьный планировщик</h1>
+
+    <p>Моя школа, мои планы, мои цели ✨</p>
+
 </header>
 
-<main>
+
+<main class="container">
+
 
     <!-- РАСПИСАНИЕ -->
+
     <section class="card">
+
         <h2>📅 Расписание</h2>
 
         <div class="days">
+
             <button class="day active" data-day="monday">Пн</button>
             <button class="day" data-day="tuesday">Вт</button>
             <button class="day" data-day="wednesday">Ср</button>
@@ -33,74 +49,183 @@
             <button class="day" data-day="friday">Пт</button>
             <button class="day" data-day="saturday">Сб</button>
             <button class="day" data-day="sunday">Вс</button>
+
         </div>
 
         <h3 id="dayTitle">Понедельник</h3>
 
         <div id="schedule"></div>
+
     </section>
 
 
-    <!-- ДОМАШНИЕ ЗАДАНИЯ -->
+
+    <!-- МОИ ЗАДАНИЯ -->
+
     <section class="card">
 
-        <h2>📝 Домашние задания</h2>
+        <div class="section-title">
+
+            <h2>📝 Мои задания</h2>
+
+            <button id="addTaskButton" class="add-button">
+                ＋ Добавить
+            </button>
+
+        </div>
+
+
+        <!-- ФОРМА ДОБАВЛЕНИЯ -->
+
+        <div id="taskForm" class="task-form hidden">
+
+            <input
+                type="text"
+                id="taskSubject"
+                placeholder="Предмет"
+            >
+
+            <input
+                type="text"
+                id="taskText"
+                placeholder="Что нужно сделать?"
+            >
+
+            <input
+                type="date"
+                id="taskDate"
+            >
+
+            <div class="form-buttons">
+
+                <button id="saveTaskButton">
+                    Добавить ДЗ
+                </button>
+
+                <button id="cancelTaskButton">
+                    Отмена
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ЗАДАНИЯ -->
 
         <div id="tasks">
 
-            <label class="task">
-                <input type="checkbox">
-                <span>Решить задачи по алгебре</span>
-            </label>
-
-            <label class="task">
-                <input type="checkbox">
-                <span>Выучить параграф по биологии</span>
-            </label>
-
-            <label class="task">
-                <input type="checkbox">
-                <span>Подготовиться к физике</span>
-            </label>
-
-            <label class="task">
-                <input type="checkbox">
-                <span>Прочитать произведение по литературе</span>
-            </label>
-
-            <label class="task">
-                <input type="checkbox">
-                <span>Повторить английские слова</span>
-            </label>
+            <p class="empty-message">
+                Пока нет заданий 🎉
+            </p>
 
         </div>
 
     </section>
+
 
 
     <!-- ПРОГРЕСС -->
+
     <section class="card">
 
-        <h2>📊 Мой прогресс</h2>
+        <h2>📊 Прогресс</h2>
 
-        <div class="progress-bar">
+        <div class="progress-container">
+
             <div id="progress"></div>
+
         </div>
 
-        <p id="progressText">Выполнено: 0 из 5</p>
+        <p id="progressText">
+            Выполнено: 0 из 0
+        </p>
 
     </section>
 
+
+
+    <!-- МОИ ЗАНЯТИЯ -->
+
+    <section class="card">
+
+        <h2>🎹 Мои занятия</h2>
+
+        <div class="activity">
+
+            <strong>Музыкальная школа</strong>
+
+            <span>
+                🎵 Моё дополнительное занятие
+            </span>
+
+        </div>
+
+        <div class="activity">
+
+            <strong>Свободное время</strong>
+
+            <span>
+                ☕ Отдых, друзья, хобби
+            </span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ЦЕЛИ -->
+
+    <section class="card">
+
+        <h2>🎯 Мои цели</h2>
+
+        <label class="task">
+
+            <input type="checkbox">
+
+            <span>
+                Закончить четверть на отлично
+            </span>
+
+        </label>
+
+        <label class="task">
+
+            <input type="checkbox">
+
+            <span>
+                Не откладывать домашку
+            </span>
+
+        </label>
+
+        <label class="task">
+
+            <input type="checkbox">
+
+            <span>
+                Оставлять время на отдых
+            </span>
+
+        </label>
+
+    </section>
+
+
 </main>
 
-  
 
 <footer>
-    Мой планировщик 💖
+
+    <p>Сделано с ❤️ для учёбы</p>
+
 </footer>
 
 
 <script src="script.js"></script>
 
 </body>
+
 </html>
